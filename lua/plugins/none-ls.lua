@@ -5,6 +5,9 @@ return {
          "nvimtools/none-ls-extras.nvim",
       },
       config = function()
+         local map = vim.keymap.set
+         require("vim-keybinds").none_ls(map)
+
          local null_ls = require("null-ls")
 
          null_ls.setup({
@@ -18,7 +21,6 @@ return {
             },
          })
          
-         vim.keymap.set('n', '<leader>gf', vim.lsp.buf.format, {})
       end
    }
 }

@@ -1,29 +1,50 @@
-# Keybinds
-**lead is whatever is set as the leadin char, currently it is Space**
-## Custom Keybinds
+# Neovim Keybinds
 
-### Config
-`lead + els` lists disabled LSP servers and allows input to enable one.
-`lead + dls` lists enabled LSP servers and allows input to disable one.
+## General
 
-### Utils
-`lead + ct` lets you pick the editor theme from installed themes.
-`lead + gd` Go to definition of selected
-`lead + gf` Format
-`Ctl + L` opens file system to the left
-`Ctl + R` open file system to the right
-`lead + ff` opens file finder
-`lead + fg` grep files
+| Keybind | Description |
+|---------|-------------|
+| `<C-w>` | Write |
+| `<C-q>` | Write, quit, exit |
+| `<Leader>els` | Enable LSP server |
+| `<Leader>dls` | Disable LSP server |
+| `<Leader>ct` | Change theme |
 
+## LSP
 
-### Debug
-`lead + ca` open Code Actions
-`lead + dt` toggle breakpoint
-`leader + dbg` toggle debugger, continue
-`Ctl + q` write and quit all (:wqa)
-## Handy Keybinds
-### Neo-Tree
-`A` to add file
-`D` to delete file
-`R` to rename file
-`uppercase S` to split horiozntal, `lowercase s` to split vertical
+| Keybind | Description |
+|---------|-------------|
+| `<Leader>hov` | Show hover documentation |
+| `<Leader>def` | Moves cursor to definition of highlighted item |
+| `<Leader>ca` | Opens the code actions window (normal & visual mode) |
+| `<Leader>for` | Formats the file (when no LSP is attached) |
+
+## DAP (Debug Adapter Protocol)
+
+| Keybind | Description |
+|---------|-------------|
+| `<Leader>dbt` | Toggle a breakpoint |
+| `<Leader>dbg` | Continue the program execution or open the debugger |
+| `<Leader>dbo` | Step over the current breakpoint |
+| `<Leader>dbi` | Step into the function |
+| `<Leader>dbu` | Step out of current breakpoint and continue execution |
+| `<Leader>dbr` | Restart the debugging process |
+| `<Leader>osv` | Launch osv debug server |
+
+## Telescope
+
+| Keybind | Description |
+|---------|-------------|
+| `<Leader>tsf` | Open file finder window |
+| `<Leader>tsg` | Open grep window |
+
+## Neotree
+
+| Keybind | Description |
+|---------|-------------|
+| `<Leader>ntl` | Open filesystem to the left |
+| `<Leader>ntr` | Open filesystem to the right |
+| `<Leader>ntt` | Open filesystem to the top |
+| `<Leader>ntb` | Open filesystem to the bottom |
+| `<Leader>ntf` | Open filesystem as floating window |
+| `<Leader>ntc` | Open filesystem within current window |

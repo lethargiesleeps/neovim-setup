@@ -13,6 +13,13 @@ For available servers view [to this list](https://github.com/neovim/nvim-lspconf
 6. In the function `enable_servers_for_project()`, if needed or desired, add the name of the directories to be ignoried in the `local skip_dirs = {...}` table.
 7. If needed, navigate to `./lua/plugins/completions.lua`. In the `config` function for `nvim-cmp`, underthe global `vim.lsp.config` (there is a comment where to insert...) add any additional `vim.lsp.config` functions as needed, the first argument should be the name of the Language Server.
 
+# Adding Keybinds
+1. Add an entery to the `M` table by assigning a `function(map)` in `/lua/vim-keybinds.lua`. If keybind is related to plugin, make the entry name the plugin name, otherwise add it to M.general. Keybinds should follow the syntax `map('n', '<keybind>', <function or command>, {desc = 'description', [other opts...]})`.
+2. Register the keybinds in the `/lua/plugins/<plugin>.lua file` by adding the following at the bery beginning of a `config = function()` block:
 
-
+```lua
+local map = vim.keymap.set
+require("vim-keybinds").whatever_plugin_entry(map)
+```
+Keybinds in M.general are already registered in `/lua/vim-options.lua`.
 
