@@ -36,3 +36,4 @@ if neotree_at_startup then
       end,
    })
 end
+
