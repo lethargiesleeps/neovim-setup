@@ -18,7 +18,8 @@
 
 ### Debug
 `lead + ca` open Code Actions
-
+`lead + dt` toggle breakpoint
+`leader + dbg` toggle debugger, continue
 `Ctl + q` write and quit all (:wqa)
 ## Handy Keybinds
 ### Neo-Tree
