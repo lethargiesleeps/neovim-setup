@@ -50,8 +50,19 @@ M.neotree = function(map)
 end
 
 M.general = function(map)
-	map("n", "<C-w>", ":w<CR>", { desc = "Write" })
+	map("n", "<C-s>", ":w<CR>", { desc = "Write" })
 	map("n", "<C-q>", ":wqa<CR>", { desc = "Write, quit, exit" })
+   map("n", '<C-c>', '"+y$', { desc = "Copy in normal mode."})
+   map("v", '<C-c>', '"+y', { desc = "Copy in visual mode."})
+   map("n", '<C-x>', '"+d$', { desc = "Cut in normal mode."})
+   map("v", '<C-x>', '"+d', { desc = "Cut in visual mode."})
+   map({'n', 'v'}, '<C-v>', '"+p', { desc = "Paste from system clipboard." })
+   map('n', '<C-z>', 'u', { desc = "Undo, normal mode."})
+   map('i', '<C-z>', '<C-o>u', { desc = "Undo, insert mode."})
+   map('n', '<C-y>', '<C-r>', { desc = "Redo, normal mode."})
+   map('i', '<C-y>', '<C-o><c-r>', { desc = "Redo, insert mode."})
+
+
 	map("n", "<Leader>els", function()
 		local disabled = get_disabled_servers()
 		local name = pick_server(disabled, "Disabled servers")

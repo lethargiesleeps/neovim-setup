@@ -4,8 +4,13 @@
 
 | Keybind | Description |
 |---------|-------------|
-| `<C-w>` | Write |
+| `<C-s>` | Write |
 | `<C-q>` | Write, quit, exit |
+| `<C-c>` | Copy |
+| `<C-x>` | Cut |
+| `<C-p>` | Paste |
+| `<C-z>` | Undo |
+| `<C-y>` | Redo |
 | `<Leader>els` | Enable LSP server |
 | `<Leader>dls` | Disable LSP server |
 | `<Leader>ct` | Change theme |

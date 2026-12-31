@@ -4,9 +4,7 @@ vim.cmd("set softtabstop=3")
 vim.cmd("set shiftwidth=3")
 vim.opt.number = true
 vim.opt.relativenumber = false
--- Make sure to setup `mapleader` and `maplocalleader` before
--- loading lazy.nvim so that mappings are correct.
--- This is also a good place to setup other settings (vim.opt)
+vim.opt.background = "dark"
 vim.g.mapleader = " "
 vim.g.maplocalleader = "\\"
 
@@ -23,6 +21,13 @@ _G.themes = _G.themes or {
   tokyonight_storm = "tokyonight-storm",
   tokyonight_day = "tokyonight-day",
   tokyonight_moon = "tokyonight-moon",
+  kanagawa = "kanagawa",
+  nightfox = "nightfox",
+  rose_pine = "rose-pine",
+  lush = "lush",
+  oxocarbon = "oxocarbon",
+  moonfly = "moonfly"
+
 }
 
 -- switch theme
